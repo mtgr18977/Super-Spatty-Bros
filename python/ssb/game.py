@@ -458,24 +458,36 @@ class Game:
             self.state.new_game()
         self.goto(LevelScene(self, name))
 
+    def frame(self, clock, state):
+        """Um quadro: eventos, simulação em passo fixo e desenho. Compartilhado por desktop e web."""
+        state["acc"] += min(clock.tick(C.FPS) / 1000.0, 0.25)
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                self.running = False
+            self.input.feed(event)
+            self.scene.handle(event)
+        while state["acc"] >= C.STEP:
+            state["acc"] -= C.STEP
+            if isinstance(self.scene, LevelScene):
+                self.scene.update(C.STEP, self.input.poll())
+            else:
+                self.scene.update(C.STEP)
+        self.scene.draw(self.screen)
+        pygame.display.flip()
+
     def run(self):
-        clock = pygame.time.Clock()
-        acc = 0.0
+        clock, state = pygame.time.Clock(), {"acc": 0.0}
         while self.running:
-            acc += min(clock.tick(C.FPS) / 1000.0, 0.25)
-            for event in pygame.event.get():
-                if event.type == pygame.QUIT:
-                    self.running = False
-                self.input.feed(event)
-                self.scene.handle(event)
-            while acc >= C.STEP:
-                acc -= C.STEP
-                if isinstance(self.scene, LevelScene):
-                    self.scene.update(C.STEP, self.input.poll())
-                else:
-                    self.scene.update(C.STEP)
-            self.scene.draw(self.screen)
-            pygame.display.flip()
+            self.frame(clock, state)
+        pygame.quit()
+
+    async def run_async(self):
+        """Versão para o navegador (pygbag): cada quadro devolve o controle ao navegador."""
+        import asyncio
+        clock, state = pygame.time.Clock(), {"acc": 0.0}
+        while self.running:
+            self.frame(clock, state)
+            await asyncio.sleep(0)
         pygame.quit()
 
 

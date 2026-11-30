@@ -1,10 +1,18 @@
 """Carregamento (e cache) de sprites, sons e fontes."""
 import json
 import os
+import sys
 
 import pygame
 
 from .constants import ASSETS, PX_PER_UNIT
+
+WEB = sys.platform == "emscripten"       # rodando no navegador (pygbag)
+
+
+def _audio_name(filename):
+    """No navegador só usamos .ogg (o build web converte os .wav/.mp3)."""
+    return os.path.splitext(filename)[0] + ".ogg" if WEB else filename
 
 
 class _Mute:
@@ -64,7 +72,7 @@ class Assets:
             return _Mute()
         if filename not in self._sounds:
             try:
-                self._sounds[filename] = pygame.mixer.Sound(os.path.join(ASSETS, "audio", filename))
+                self._sounds[filename] = pygame.mixer.Sound(os.path.join(ASSETS, "audio", _audio_name(filename)))
             except pygame.error:
                 self._sounds[filename] = _Mute()
         return self._sounds[filename]
@@ -73,7 +81,7 @@ class Assets:
         if not self.audio_ok:
             return
         try:
-            pygame.mixer.music.load(os.path.join(ASSETS, "audio", filename))
+            pygame.mixer.music.load(os.path.join(ASSETS, "audio", _audio_name(filename)))
             pygame.mixer.music.set_volume(volume)
             pygame.mixer.music.play(-1 if loop else 0)
         except pygame.error:
@@ -90,6 +98,8 @@ class Assets:
         if key not in self._fonts:
             if title:
                 self._fonts[key] = pygame.font.Font(os.path.join(ASSETS, "fonts", "Adventure.otf"), size)
+            elif WEB:                      # sem fontes do sistema no navegador: usa a embutida do pygame
+                self._fonts[key] = pygame.font.Font(None, int(size * 1.3))
             else:
                 self._fonts[key] = pygame.font.SysFont("dejavusans,arial,helvetica", size, bold=True)
         return self._fonts[key]

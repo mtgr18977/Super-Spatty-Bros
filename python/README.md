@@ -93,3 +93,30 @@ python tools/extract_unity.py
 
 Ideia original: Brian Winn e Greg Kozma (Michigan State University, curso do Coursera). Arte e áudio vêm do
 material do curso. Veja a seção de licenciamento em `../ANALISE.md` antes de redistribuir.
+
+## Rodar no navegador (Netlify)
+
+O jogo também roda no navegador via [pygbag](https://github.com/pygame-web/pygbag) (Python em WebAssembly).
+O Netlify só serve arquivos estáticos, então basta publicar a pasta `web/` da raiz do repositório.
+
+**Testar localmente**
+
+```bash
+cd web && python -m http.server 8000      # abra http://localhost:8000 e clique na tela para iniciar
+```
+
+**Publicar:** no Netlify use *Add new site → Import from Git*; o `netlify.toml` já aponta `publish = "web"` (sem build).
+Ou arraste a pasta `web/` em *Deploys → drag and drop*.
+
+**Regenerar `web/`** depois de mudar o jogo (precisa de `ffmpeg`):
+
+```bash
+pip install pygbag && python tools/build_web.py
+```
+
+Detalhes da versão web:
+- O primeiro clique na página é obrigatório (o navegador só libera o áudio depois de um gesto do usuário).
+- O runtime do Python (~7 MB) é baixado do CDN do pygbag na primeira visita; o jogo em si tem ~1,4 MB. Precisa de internet.
+- O áudio é convertido para `.ogg` mono no build; a fonte do texto corrido é a embutida do pygame.
+- Recorde e fases liberadas são salvos no armazenamento virtual do pygbag, que pode não persistir entre visitas.
+- Funciona no teclado (setas/WASD + espaço). Não há controles de toque.

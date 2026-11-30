@@ -247,5 +247,30 @@ class Menus(unittest.TestCase):
         self.assertFalse(g.running)
 
 
+class Web(unittest.TestCase):
+    """Caminhos usados só no navegador (pygbag), exercitados no desktop."""
+
+    def test_laco_assincrono_roda_e_fecha(self):
+        import asyncio
+        import pygame
+        g = make_game()
+        g.running = True
+        pygame.time.set_timer(pygame.QUIT, 300, loops=1)
+        asyncio.run(g.run_async())
+        self.assertFalse(g.running)
+
+    def test_audio_vira_ogg_e_fonte_embutida_no_navegador(self):
+        from ssb import assets
+        old = assets.WEB
+        assets.WEB = True
+        try:
+            self.assertEqual(assets._audio_name("Music_GameLose.mp3"), "Music_GameLose.ogg")
+            self.assertEqual(assets._audio_name("PlayerJump.wav"), "PlayerJump.ogg")
+            a = assets.Assets()
+            self.assertGreater(a.font(24).render("Início ção", True, (255, 255, 255)).get_width(), 10)
+        finally:
+            assets.WEB = old
+
+
 if __name__ == "__main__":
     unittest.main()

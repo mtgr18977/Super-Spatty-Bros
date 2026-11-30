@@ -19,7 +19,8 @@ _game = None
 def make_game():
     """Um único Game por processo (pygame.init é caro e global)."""
     global _game
-    if _game is None:
+    import pygame
+    if _game is None or not pygame.get_init():      # run() encerra o pygame ao fechar o jogo
         os.environ["SSB_SAVE"] = os.path.join(tempfile.mkdtemp(), "save.json")
         _game = Game()
     _game.state.new_game()
