@@ -120,3 +120,24 @@ Detalhes da versão web:
 - O áudio é convertido para `.ogg` mono no build; a fonte do texto corrido é a embutida do pygame.
 - Recorde e fases liberadas são salvos no armazenamento virtual do pygbag, que pode não persistir entre visitas.
 - Funciona no teclado (setas/WASD + espaço). Não há controles de toque.
+
+## Gerar o .exe (Windows) pelo GitHub Actions
+
+O workflow `.github/workflows/build-exe.yml` roda os testes, empacota o jogo com PyInstaller
+(arquivo único, sem janela de console, assets embutidos) e dá um teste rápido de abertura.
+
+- **Baixar:** aba *Actions* > execução mais recente de *Build Windows .exe* > *Artifacts* >
+  `SuperSpattyBros-windows` (contém o `.exe` e um `.zip`).
+- **Rodar sob demanda:** *Actions* > *Build Windows .exe* > *Run workflow* (disponível depois que o
+  workflow estiver na branch principal).
+- **Release:** ao criar uma tag `v*` (ex.: `git tag v1.0 && git push origin v1.0`), o `.zip` também vai
+  para a página de Releases.
+- **Localmente (no Windows):**
+
+```bash
+pip install -r requirements.txt pyinstaller
+pyinstaller --noconfirm --clean --onefile --windowed --name SuperSpattyBros --add-data "assets;assets" run.py
+```
+
+O executável não é assinado: o Windows SmartScreen pode avisar "editor desconhecido" na primeira
+execução (*Mais informações > Executar assim mesmo*). O recorde fica em `%USERPROFILE%\.super_spatty_bros.json`.
