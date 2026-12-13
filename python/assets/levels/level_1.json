@@ -1,0 +1,840 @@
+{
+ "name": "Level 1",
+ "camera": {
+  "x": 0.01,
+  "y": 0.38,
+  "ortho": 5,
+  "color": [
+   49,
+   77,
+   121
+  ],
+  "mask": 4294965247
+ },
+ "player": {
+  "x": -0.02,
+  "y": -1.51
+ },
+ "goal": {
+  "x": -0.025,
+  "y": 4.61,
+  "radius": 0.3071
+ },
+ "tiles": [
+  {
+   "x": -5.91,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -2.61,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -1.61,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -0.9,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -0.2,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 0.69,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 1.69,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 2.69,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 5.99,
+   "y": -3.33,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  }
+ ],
+ "platforms": [
+  {
+   "x": -10.87,
+   "y": -0.3,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": -8.93,
+   "y": -0.3,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": -6.96,
+   "y": -0.3,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": -5.06,
+   "y": -0.3,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": -3.09,
+   "y": -0.3,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": 3.07,
+   "y": -0.34,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": 5.04,
+   "y": -0.34,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": 6.94,
+   "y": -0.34,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": 8.91,
+   "y": -0.34,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  },
+  {
+   "x": 10.91,
+   "y": -0.34,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   }
+  }
+ ],
+ "moving_platforms": [
+  {
+   "x": 0.0,
+   "y": 2.0,
+   "z": 0.0,
+   "sprite": "Platform",
+   "sort": 2,
+   "order": 0,
+   "box": {
+    "w": 2.0,
+    "h": 0.0838,
+    "ox": 0.0,
+    "oy": 0.2581
+   },
+   "waypoints": [
+    [
+     -3.0,
+     2.0
+    ],
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "speed": 9.0,
+   "wait": 0.0,
+   "loop": true
+  }
+ ],
+ "enemies": [
+  {
+   "x": -9.98,
+   "y": 0.88,
+   "z": 0.0,
+   "sprite": "Enemy_Idle_1",
+   "sort": 2,
+   "order": 0,
+   "speed": 4.0,
+   "wait": 0.0,
+   "stun_time": 3.0,
+   "loop": true,
+   "waypoints": [
+    [
+     -3.88,
+     0.28
+    ],
+    [
+     -10.76,
+     0.34
+    ]
+   ]
+  },
+  {
+   "x": 0.12,
+   "y": 2.87,
+   "z": 0.0,
+   "sprite": "Enemy_Idle_1",
+   "sort": 2,
+   "order": 0,
+   "speed": 4.0,
+   "wait": 1.0,
+   "stun_time": 3.0,
+   "loop": true,
+   "waypoints": []
+  },
+  {
+   "x": 5.0123,
+   "y": 0.8733,
+   "z": 0.0,
+   "sprite": "Enemy_Idle_1",
+   "sort": 2,
+   "order": 0,
+   "speed": 4.0,
+   "wait": 0.0,
+   "stun_time": 3.0,
+   "loop": true,
+   "waypoints": [
+    [
+     11.1123,
+     0.2733
+    ],
+    [
+     4.2323,
+     0.3333
+    ]
+   ]
+  }
+ ],
+ "coins": [
+  {
+   "x": -7.85,
+   "y": 2.0,
+   "value": 1
+  },
+  {
+   "x": -4.59,
+   "y": 2.07,
+   "value": 1
+  },
+  {
+   "x": -4.32,
+   "y": -4.0,
+   "value": 1
+  },
+  {
+   "x": 3.529,
+   "y": 1.0854,
+   "value": 1
+  },
+  {
+   "x": 4.81,
+   "y": 1.88,
+   "value": 1
+  },
+  {
+   "x": 5.96,
+   "y": 2.87,
+   "value": 1
+  },
+  {
+   "x": 6.98,
+   "y": 3.03,
+   "value": 1
+  },
+  {
+   "x": 8.0,
+   "y": 2.73,
+   "value": 1
+  },
+  {
+   "x": 8.83,
+   "y": 2.1,
+   "value": 1
+  },
+  {
+   "x": 9.49,
+   "y": 1.47,
+   "value": 1
+  }
+ ],
+ "kill_zones": [
+  {
+   "x": 0.06,
+   "y": -5.76,
+   "w": 100.0,
+   "h": 1.0
+  }
+ ],
+ "decor": [
+  {
+   "x": -22.5383,
+   "y": -5.2598,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -22.5383,
+   "y": -3.4998,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -18.7983,
+   "y": -5.2598,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -16.0783,
+   "y": -3.4698,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -15.9383,
+   "y": -5.2198,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -12.3683,
+   "y": -5.2598,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -12.2983,
+   "y": -3.3698,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -9.5083,
+   "y": -5.2198,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -9.4083,
+   "y": -3.4398,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -8.2269,
+   "y": 4.5328,
+   "z": 0.0,
+   "sprite": "Clouds_1",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -5.82,
+   "y": -2.32,
+   "z": 0.0,
+   "sprite": "Tree",
+   "sort": 5,
+   "order": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -5.4537,
+   "y": 4.3612,
+   "z": 0.0,
+   "sprite": "Clouds_3",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -5.0683,
+   "y": -5.2198,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -2.7091,
+   "y": 3.6751,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -2.5376,
+   "y": 4.5899,
+   "z": 0.0,
+   "sprite": "Clouds_3",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -2.4083,
+   "y": -3.4798,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 0.0817,
+   "y": -5.2498,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 2.0082,
+   "y": 4.5042,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 4.04,
+   "y": 4.25,
+   "z": 0.0,
+   "sprite": "Clouds_2",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 4.4717,
+   "y": -3.44,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 5.4389,
+   "y": 4.5899,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 6.08,
+   "y": -2.32,
+   "z": 0.0,
+   "sprite": "Tree",
+   "sort": 5,
+   "order": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 6.2017,
+   "y": -5.2498,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 9.0412,
+   "y": 4.304,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 10.8138,
+   "y": 4.0467,
+   "z": 0.0,
+   "sprite": "Clouds_1",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 11.2617,
+   "y": -3.4198,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 11.2917,
+   "y": -5.2398,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 14.3517,
+   "y": -3.3498,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 14.3817,
+   "y": -5.2798,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 16.3017,
+   "y": -5.2698,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 19.1317,
+   "y": -3.3198,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 19.3917,
+   "y": -5.2398,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 23.6617,
+   "y": -5.1898,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 23.6717,
+   "y": -3.2698,
+   "z": 0.0,
+   "sprite": "Mountains",
+   "sort": 0,
+   "order": 0,
+   "layer": 11,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "background_camera": {
+  "x": 0.01,
+  "y": 0.38,
+  "ortho": 6,
+  "color": [
+   49,
+   77,
+   121
+  ],
+  "mask": 2048
+ }
+}

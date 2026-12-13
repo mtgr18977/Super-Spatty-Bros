@@ -1,0 +1,5 @@
+# só para regenerar os assets a partir do projeto Unity (tools/extract_unity.py)
+pygame-ce>=2.5
+pyyaml
+psd-tools
+pillow

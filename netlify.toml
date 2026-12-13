@@ -1,0 +1,9 @@
+# Publica a versão web do port Python (gerada por python/tools/build_web.py).
+[build]
+  publish = "web"
+
+# O jogo carrega o runtime do pygbag (WebAssembly); estes cabeçalhos ajudam o cache dos assets
+[[headers]]
+  for = "/*.apk"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

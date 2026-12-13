@@ -1,0 +1,1192 @@
+{
+ "name": "Level 2",
+ "camera": {
+  "x": 0.0,
+  "y": 0.0,
+  "ortho": 5,
+  "color": [
+   49,
+   77,
+   121
+  ],
+  "mask": 4294967295
+ },
+ "player": {
+  "x": -11.48,
+  "y": 3.69
+ },
+ "goal": {
+  "x": 12.3594,
+  "y": 1.3481,
+  "radius": 0.3071
+ },
+ "tiles": [
+  {
+   "x": -12.3636,
+   "y": -3.5615,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3636,
+   "y": -1.69,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3636,
+   "y": 0.12,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3636,
+   "y": 1.52,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3636,
+   "y": 2.75,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3636,
+   "y": 4.04,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3608,
+   "y": 4.5012,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3108,
+   "y": -0.8488,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3108,
+   "y": 0.5712,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3108,
+   "y": 1.8112,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3108,
+   "y": 3.1112,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.3108,
+   "y": 3.5812,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.31,
+   "y": -4.47,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -12.31,
+   "y": -2.6,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -11.3708,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -10.3808,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -9.43,
+   "y": -3.63,
+   "z": 0.0,
+   "sprite": "Dirt_Hazard",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -9.4208,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -8.5408,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -8.5408,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -3.9088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -3.2988,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -2.6888,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -2.0488,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -1.3488,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -7.5508,
+   "y": -1.3488,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -6.5908,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -6.5908,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -6.5908,
+   "y": -3.9088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -6.5908,
+   "y": -3.2988,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -6.5908,
+   "y": -2.3388,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -6.5908,
+   "y": -1.3488,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -5.8876,
+   "y": -1.0675,
+   "z": 0.0,
+   "sprite": "Dirt_Hazard",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -5.8808,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -5.8808,
+   "y": -3.9088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -5.8808,
+   "y": -3.2988,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -5.8808,
+   "y": -2.6888,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -5.8808,
+   "y": -1.9888,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -4.8908,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -4.8908,
+   "y": -3.9988,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -4.0176,
+   "y": -3.1275,
+   "z": 0.0,
+   "sprite": "Dirt_Hazard",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -4.0108,
+   "y": -3.9988,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -4.0108,
+   "y": -3.4388,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -3.9308,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -3.0508,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -3.0508,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -2.0608,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -2.0608,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -1.1008,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -1.1008,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -1.0308,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": -0.0408,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 0.9192,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 1.7992,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 1.7992,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 2.7892,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 2.7892,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 3.0592,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 3.7492,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 3.7492,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 4.0492,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 5.0092,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 5.7924,
+   "y": -3.6575,
+   "z": 0.0,
+   "sprite": "Dirt_Hazard",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 5.8892,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 5.8892,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 6.8792,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 6.8792,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 7.4692,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 7.8392,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 7.8392,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 8.6492,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 9.4092,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 10.2992,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 10.2992,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 11.2892,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 11.2892,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 11.2892,
+   "y": -3.5588,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 11.2892,
+   "y": -2.9088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -4.5188,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -3.5588,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -2.9088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -2.2988,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -1.6888,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -1.1088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -0.4088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": -0.4088,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": 0.2312,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 12.2492,
+   "y": 0.6112,
+   "z": 0.0,
+   "sprite": "Dirt_GrassOneSide",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.2692,
+   "y": -3.3088,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.2692,
+   "y": -1.3188,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.2692,
+   "y": 4.5012,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": -4.5288,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": -4.1888,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": -2.2888,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": -0.3488,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": 0.5712,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": 1.4012,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": 1.8112,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": 2.8012,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 13.3192,
+   "y": 3.5812,
+   "z": 0.0,
+   "sprite": "Dirt_Middle",
+   "sort": 2,
+   "order": 0
+  }
+ ],
+ "platforms": [],
+ "moving_platforms": [],
+ "enemies": [
+  {
+   "x": -6.4036,
+   "y": 0.3313,
+   "z": 0.0,
+   "sprite": "Enemy_Idle_1",
+   "sort": 2,
+   "order": 0,
+   "speed": 4.0,
+   "wait": 1.0,
+   "stun_time": 3.0,
+   "loop": true,
+   "waypoints": []
+  },
+  {
+   "x": -2.4275,
+   "y": -3.5547,
+   "z": 0.0,
+   "sprite": "Enemy_Idle_1",
+   "sort": 2,
+   "order": 0,
+   "speed": 4.0,
+   "wait": 0.0,
+   "stun_time": 3.0,
+   "loop": true,
+   "waypoints": [
+    [
+     3.6725,
+     -4.1547
+    ],
+    [
+     -3.2075,
+     -4.0947
+    ]
+   ]
+  },
+  {
+   "x": -1.0826,
+   "y": -3.4562,
+   "z": 0.0,
+   "sprite": "Enemy_Idle_1",
+   "sort": 2,
+   "order": 0,
+   "speed": 4.0,
+   "wait": 0.0,
+   "stun_time": 3.0,
+   "loop": true,
+   "waypoints": [
+    [
+     5.0174,
+     -4.0562
+    ],
+    [
+     -1.8626,
+     -3.9962
+    ]
+   ]
+  }
+ ],
+ "coins": [],
+ "kill_zones": [
+  {
+   "x": -9.4959,
+   "y": -3.2638,
+   "w": 0.8673,
+   "h": 0.2476
+  },
+  {
+   "x": -5.8359,
+   "y": -0.7438,
+   "w": 0.8673,
+   "h": 0.2476
+  },
+  {
+   "x": -4.0159,
+   "y": -2.7638,
+   "w": 0.8673,
+   "h": 0.2476
+  },
+  {
+   "x": 5.7741,
+   "y": -3.2838,
+   "w": 0.8673,
+   "h": 0.2476
+  },
+  {
+   "x": 9.4043,
+   "y": -4.37,
+   "w": 2.7472,
+   "h": 1.0
+  }
+ ],
+ "decor": [
+  {
+   "x": -8.2889,
+   "y": 2.5763,
+   "z": 0.0,
+   "sprite": "Clouds_1",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -7.796,
+   "y": 3.5881,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -6.6285,
+   "y": 2.0314,
+   "z": 0.0,
+   "sprite": "Clouds_1",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -5.5128,
+   "y": 3.5881,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -4.8902,
+   "y": 2.4206,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -2.7886,
+   "y": 1.6682,
+   "z": 0.0,
+   "sprite": "Clouds_1",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": -2.2957,
+   "y": 2.8876,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 1.596,
+   "y": 3.1211,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 2.8933,
+   "y": 2.3687,
+   "z": 0.0,
+   "sprite": "Clouds_3",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 3.9051,
+   "y": 1.8239,
+   "z": 0.0,
+   "sprite": "Clouds_1",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 4.917,
+   "y": 2.9654,
+   "z": 0.0,
+   "sprite": "Clouds_2",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 5.851,
+   "y": 1.772,
+   "z": 0.0,
+   "sprite": "Clouds_2",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 7.5115,
+   "y": 2.7319,
+   "z": 0.0,
+   "sprite": "Clouds_2",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 8.5062,
+   "y": -4.2625,
+   "z": 0.0,
+   "sprite": "Dirt_Lava",
+   "anim": "lava",
+   "scale": [
+    1.0,
+    1.0
+   ],
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 8.55,
+   "y": 1.33,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 9.4944,
+   "y": -4.2625,
+   "z": 0.0,
+   "sprite": "Dirt_Lava",
+   "anim": "lava",
+   "scale": [
+    1.0,
+    1.0
+   ],
+   "sort": 2,
+   "order": 0
+  },
+  {
+   "x": 9.6908,
+   "y": 2.4465,
+   "z": 0.0,
+   "sprite": "Clouds_2",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 10.44,
+   "y": 1.33,
+   "z": 0.0,
+   "sprite": "Clouds_0",
+   "sort": 2,
+   "order": 0,
+   "layer": 0,
+   "scale": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "x": 10.4824,
+   "y": -4.2625,
+   "z": 0.0,
+   "sprite": "Dirt_Lava",
+   "anim": "lava",
+   "scale": [
+    1.0,
+    1.0
+   ],
+   "sort": 2,
+   "order": 0
+  }
+ ]
+}
