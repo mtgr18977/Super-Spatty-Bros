@@ -2,7 +2,10 @@ name: Build Windows .exe
 
 # Gera SuperSpattyBros.exe (PyInstaller, arquivo único, sem console) a partir do port em python/.
 #   - Manualmente: aba Actions > "Build Windows .exe" > Run workflow
-#   - Automático: em pull requests e pushes que mexam em python/**, e em tags v* (a tag também cria um Release)
+#   - Automático: em pull requests e pushes que mexam em python/**, e em tags v*
+#   - Release automático: a cada push no master, lê python/VERSION; se a tag v<VERSION> ainda não
+#     tem Release, cria um (com o .zip do .exe). Para lançar a próxima versão, basta subir o VERSION.
+#     Empurrar uma tag v* à mão também publica o Release.
 on:
   workflow_dispatch:
   pull_request:
@@ -77,10 +80,33 @@ jobs:
             python/dist/SuperSpattyBros-windows.zip
           if-no-files-found: error
 
-      - name: Publicar no Release (só em tags v*)
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Definir versão do Release
+        id: ver
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            TAG="$GITHUB_REF_NAME"; SKIP=false
+          else
+            TAG="v$(tr -d '[:space:]' < VERSION)"
+            # No master, só publica se essa versão ainda não tem Release (evita duplicar a cada merge).
+            if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then SKIP=true; else SKIP=false; fi
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+          echo "Release: $TAG (pular: $SKIP)"
+
+      - name: Publicar o Release
+        if: github.event_name == 'push' && steps.ver.outputs.skip != 'true'
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          target_commitish: ${{ github.sha }}
+          name: ${{ steps.ver.outputs.tag }}
+          body_path: .github/release-notes.md
+          generate_release_notes: true
+          prerelease: ${{ startsWith(steps.ver.outputs.tag, 'v0.') }}
           files: python/dist/SuperSpattyBros-windows.zip
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
