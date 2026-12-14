@@ -141,3 +141,10 @@ pyinstaller --noconfirm --clean --onefile --windowed --name SuperSpattyBros --ad
 
 O executável não é assinado: o Windows SmartScreen pode avisar "editor desconhecido" na primeira
 execução (*Mais informações > Executar assim mesmo*). O recorde fica em `%USERPROFILE%\.super_spatty_bros.json`.
+
+### Lançar uma nova versão (Release automático)
+
+A versão está em `python/VERSION`. A cada merge no `master`, o workflow confere se a tag
+`v<versão>` já tem Release; se não tiver, ele cria um (marcado como pré-lançamento enquanto a versão
+começar com `0.`) com o `SuperSpattyBros-windows.zip` anexado e as notas de `.github/release-notes.md`.
+Para lançar a próxima: edite `python/VERSION` (ex.: `0.0.2`), atualize as notas se quiser e faça o merge.
